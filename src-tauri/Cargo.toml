@@ -1,0 +1,36 @@
+[package]
+name = "app"
+version = "0.2.0-beta.1"
+description = "EchoNote audio transcription desktop application"
+authors = ["EchoNote contributors"]
+license = "MIT"
+repository = "https://github.com/Ayscough/meeting-asr"
+edition = "2024"
+rust-version = "1.90"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7.4", features = [] }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.12.5", features = ["macos-private-api"] }
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-dialog = "2"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-app-kit = { version = "0.3.2", default-features = false, features = ["NSWindow", "NSEvent", "NSScreen", "NSApplication", "NSButton", "NSControl", "NSMenu", "NSMenuItem", "NSView", "NSAnimation", "NSAnimationContext", "block2"] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["NSGeometry"] }
+objc2 = "0.6.5"
+block2 = "0.6.2"
+chrono = { version = "0.4.45", default-features = false, features = ["std"] }

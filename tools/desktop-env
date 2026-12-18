@@ -1,0 +1,16 @@
+#!/bin/sh
+# Run a command with the isolated Meeting ASR desktop toolchain.
+set -eu
+project_root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+export CARGO_HOME="$project_root/.toolchain/cargo"
+export RUSTUP_HOME="$project_root/.toolchain/rustup"
+export npm_config_cache="$project_root/.toolchain/npm-cache"
+export COREPACK_HOME="$project_root/.toolchain/corepack"
+export PNPM_HOME="$project_root/.toolchain/pnpm"
+export XDG_CACHE_HOME="$project_root/.toolchain/cache"
+export PATH="$project_root/.toolchain/node/bin:$project_root/.toolchain/js/node_modules/.bin:$CARGO_HOME/bin:$PATH"
+if [ "$#" -eq 0 ]; then
+  echo 'Usage: tools/desktop-env <command> [arguments...]' >&2
+  exit 2
+fi
+exec "$@"

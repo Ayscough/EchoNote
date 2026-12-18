@@ -1,0 +1,81 @@
+html.floating-window:has(.en-dock),html.floating-window:has(.en-dock) body {overflow:hidden;margin:0;min-width:0}
+.en-dock {
+  --black:#000; --signal:#f4f4f5; --safe:var(--notch-top,0px);
+  background:linear-gradient(#000 calc(max(32px,var(--safe)) + 4px),#101011 100%); color:#f8f9fa; color-scheme:dark;
+  font:13px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;
+  width:calc(var(--island-width,var(--compact)) - 24px);height:calc(max(32px,var(--safe)) + 4px);
+  position:absolute;left:50%;top:0;transform:translateX(-50%);
+  transform-origin:top center;
+  border-radius:0 0 18px 18px;
+  transition:width 300ms var(--ease-drawer),height 300ms var(--ease-drawer),
+    border-radius 300ms var(--ease-drawer),box-shadow 220ms var(--ease-out);
+  user-select:none;
+}
+.en-dock::before,.en-dock::after {content:"";position:absolute;top:0;width:12px;height:12px;background:radial-gradient(circle at left bottom,transparent 11.5px,var(--black) 12px);right:100%}
+.en-dock::after {left:100%;transform:scaleX(-1)}
+.en-dock[data-active=true] {width:510px;height:calc(174px + var(--safe));border-radius:0 0 27px 27px;box-shadow:0 6px 12px #0003}
+.en-dock button,.en-dock label {display:flex;align-items:center;justify-content:center;cursor:pointer;border:none;background:transparent;color:inherit;padding:0;font:inherit;gap:5px}
+.en-dock button:disabled {opacity:.48;cursor:default}
+/* The cap and the panel share a clip, so text never paints beyond the shell.
+   Keep both layouts stable and cross-fade without a transparent interval. */
+.en-clip {position:absolute;inset:0;border-radius:inherit;overflow:hidden}
+.en-mini,.en-body {
+  position:absolute;left:50%;top:0;transform:translateX(-50%);
+  transition:opacity 150ms linear,transform 220ms var(--ease-out);
+  will-change:opacity,transform;
+}
+.en-dock .en-mini {
+  font-size:12px;font-weight:550;justify-content:space-between;font-variant-numeric:tabular-nums;
+  width:calc(var(--island-width,var(--compact)) - 24px);height:calc(max(32px,var(--safe)) + 4px);
+}
+.en-body {
+  width:510px;height:calc(174px + var(--safe));display:grid;grid-template-columns:178px 1fr;
+  padding:calc(19px + var(--safe)) 23px 19px 24px;opacity:0;pointer-events:none;
+  transform:translate(-50%,-6px);
+}
+.en-dock[data-active=true] .en-mini {opacity:0;pointer-events:none}
+.en-dock[data-active=true] .en-body {opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.en-dock small {font-size:11px;font-weight:450;color:#b6b6bb;white-space:nowrap}
+.en-dock b {width:7px;height:7px;border-radius:100%;background:var(--signal)}
+.en-mini b,.en-dock b.live {background:#ff7168}
+.en-dock b.paused {background:#ffc277}
+.en-dock header,.en-dock footer,.en-dock form,.en-wave {display:flex;align-items:center;gap:7px}
+.en-dock header {height:23px}
+.en-dock header button {margin-left:auto;width:24px;height:24px;border-radius:50%;color:#b7bbbf}
+.en-dock header button:hover,.en-dock footer label:hover {background:#ffffff18;color:white}
+.en-record {padding-right:21px;border-right:1px solid #ffffff21;font-size:12px}
+.en-record strong {display:block;font-size:31px;line-height:42px;font-weight:500;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.en-wave {height:30px;gap:3px;overflow:hidden}
+.en-wave i {display:block;background:var(--signal);width:2px;border-radius:4px;transition:height 95ms ease-out}
+.en-error {color:#ffaea6;height:30px;line-height:15px;overflow:auto}
+.en-record footer {margin-top:8px;gap:10px}
+.en-record footer button,.en-record footer label {height:32px;min-width:32px;border-radius:18px;background:#29292d;padding:0 9px}
+.en-record footer label {position:relative;overflow:hidden}
+.en-record select {position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
+.en-record footer .en-start {background:var(--island-action);color:white}
+.en-record footer .en-stop {background:#ff7069;color:#200b0b}
+.en-record footer .en-danger {color:#ff9d98}
+.en-record footer button:hover {filter:brightness(1.22)}
+.en-tasks {min-width:0;padding-left:22px;display:flex;flex-direction:column;height:136px}
+.en-tasks header {font-size:15px;font-weight:600;margin-bottom:5px}
+.en-tasks header button {border:1px solid #ffffff50;height:20px;width:20px}
+.en-list {overflow-y:auto;scrollbar-width:none}
+.en-list p {color:#aeb4b5;font-size:12px;margin-top:22px}
+.en-list button {height:36px;width:100%;text-align:left;justify-content:flex-start;gap:9px}
+.en-list button+button {border-top:1px solid #ffffff0f}
+.en-list span {flex:1;min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.en-list i {height:15px;width:15px;border:1.4px solid #939399;border-radius:50%;display:grid;place-items:center;color:transparent}
+.en-list button:hover i {color:var(--signal);border-color:var(--signal)}
+.en-tasks form {min-height:36px;color:var(--signal)}
+.en-tasks input {font-size:13px;min-width:0;flex:1;background:#25272a;border-radius:7px;padding:5px 8px;color:white}
+@media (prefers-reduced-motion:reduce){.en-dock,.en-dock *{transition:none!important}}
+
+.en-mini>span {display:flex;align-items:center;justify-content:center;gap:6px;min-width:54px;width:calc((100% - var(--notch-width,0px)) / 2);font-size:12px;white-space:nowrap}
+.en-mini .en-wave {gap:2px}
+.en-mini .en-wave i {width:2px}
+.en-record header b:not(.live):not(.paused) {background:var(--island-action)}
+.en-dock .en-list button:hover i {color:var(--signal);border-color:var(--signal)}
+
+/* Reset the hidden panel to its compact frame before the next presentation. */
+html[data-preparing] .en-dock,
+html[data-preparing] .en-dock * {transition:none!important}

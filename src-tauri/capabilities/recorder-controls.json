@@ -1,0 +1,7 @@
+{
+  "identifier": "recorder-controls",
+  "description": "Allow the recorder to move or hide itself.",
+  "windows": ["recorder"],
+  "remote": { "urls": ["http://127.0.0.1:*"] },
+  "permissions": ["allow-recorder-window-action"]
+}

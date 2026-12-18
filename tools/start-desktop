@@ -1,0 +1,7 @@
+#!/bin/sh
+# Launch the development desktop shell using this checkout's isolated tools.
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$root"
+./tools/desktop-env npm --prefix frontend run build
+exec ./tools/desktop-env tauri dev --no-dev-server --no-watch

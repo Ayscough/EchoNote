@@ -1,0 +1,7 @@
+{
+  "identifier": "recorder-main",
+  "description": "Allow the main window to open the recorder.",
+  "windows": ["main"],
+  "remote": { "urls": ["http://127.0.0.1:*"] },
+  "permissions": ["allow-open-recorder", "allow-prepare-recorder", "allow-pick-model-folder", "allow-add-todo-to-calendar", "allow-set-minimize-recorder", "allow-main-window-action", "allow-native-audio-recorder", "core:window:allow-start-dragging"]
+}

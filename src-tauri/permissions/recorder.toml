@@ -1,0 +1,39 @@
+[[permission]]
+identifier = "allow-open-recorder"
+description = "Open the floating recorder from the main window."
+commands.allow = ["open_recorder"]
+
+[[permission]]
+identifier = "allow-prepare-recorder"
+description = "Prepare the shared recorder from the main window."
+commands.allow = ["prepare_recorder"]
+
+[[permission]]
+identifier = "allow-set-minimize-recorder"
+description = "Set whether minimizing the main window shows the recorder."
+commands.allow = ["set_minimize_recorder"]
+
+[[permission]]
+identifier = "allow-pick-model-folder"
+description = "Select a local model folder from the main window."
+commands.allow = ["pick_model_folder"]
+
+[[permission]]
+identifier = "allow-recorder-window-action"
+description = "Move or hide the floating recorder."
+commands.allow = ["recorder_window_action"]
+
+[[permission]]
+identifier = "allow-main-window-action"
+description = "Drag, maximize or sync the appearance of the main window."
+commands.allow = ["main_window_action"]
+
+[[permission]]
+identifier = "allow-native-audio-recorder"
+description = "Query native audio capture support, list audio apps, and control macOS system/dual-track audio recording from the main window."
+commands.allow = ["native_audio_capabilities", "native_list_audio_apps", "native_recorder_start", "native_recorder_control"]
+
+[[permission]]
+identifier = "allow-add-todo-to-calendar"
+description = "Open a single, user-selected all-day event in macOS Calendar."
+commands.allow = ["add_todo_to_calendar"]

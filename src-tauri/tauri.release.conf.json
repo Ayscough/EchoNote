@@ -1,0 +1,11 @@
+{
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg"],
+    "resources": {
+      "../.release/dist/echonote-backend/": "sidecar/",
+      "../.release/ffmpeg/": "ffmpeg/",
+      "native/bin/echonote-audio-capture": "native/echonote-audio-capture"
+    }
+  }
+}

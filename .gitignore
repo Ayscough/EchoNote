@@ -1,0 +1,64 @@
+# Python runtime and local environments
+.venv/
+.venv-*/
+storage/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and tooling caches
+frontend/node_modules/
+frontend/.vite/
+.cache/
+.toolchain/
+
+# User data, task records, generated results and temporary uploads
+backend/data/*
+!backend/data/.gitkeep
+
+# Downloaded model files and caches
+models/
+*.safetensors
+*.bin
+*.pt
+*.onnx
+
+# Local logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Tauri build output
+src-tauri/target/
+src-tauri/gen/
+src-tauri/native/bin/
+
+# Release staging, credentials and local signing material
+.release/
+release-artifacts/
+*.p12
+*.pfx
+*.mobileprovision
+AuthKey_*.p8
+
+# Local assistant state, OAuth sessions, exports and signing files
+/.agents/skills/
+.echonote-codex/
+.codex/
+auth.json
+*.pem
+*.key
+*.dmg
+*.app/
+*.gguf
+*.sqlite*
+*.m4a
+*.wav
+*.webm
+*.mp3
+*.mp4

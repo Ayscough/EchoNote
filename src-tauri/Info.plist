@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>用于录制您主动开始的音频，并在本机转写。</string>
+  <key>NSAudioCaptureUsageDescription</key>
+  <string>用于原生录制电脑系统声音与会议双轨音频，无需虚拟声卡，仅在本机完成转写。</string>
+</dict>
+</plist>
