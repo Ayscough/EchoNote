@@ -5,6 +5,11 @@
   <p><a href="https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1">Download for Mac</a> · <a href="README.md">简体中文</a></p>
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/home-dark.png">
+  <img src="docs/screenshots/home.png" width="100%" alt="EchoNote home with today’s tasks, file import, and recent transcripts">
+</picture>
+
 ## What you can do
 
 - **Record meetings.** Start, pause, and finish a recording from the main window or floating controls. Capture your microphone, Mac audio, or both.
@@ -13,6 +18,14 @@
 - **Create AI meeting notes.** Add an agenda or personal notes to help the AI identify key points, decisions, and action items.
 - **Follow up.** Choose which suggested tasks to add to your list. See today’s plans and upcoming deadlines on the home screen, or add an individual task to Mac Calendar.
 - **Share your work.** Save meeting notes as Markdown and export transcripts as TXT, Markdown, JSON, or SRT subtitles.
+
+## From recording to meeting notes
+
+Sample session · Planning a city walk podcast episode
+
+| Review speakers and replay any timestamp | Read the summary and choose tasks to follow up on |
+| :---: | :---: |
+| [![Review speakers and replay any timestamp](docs/screenshots/transcript.png)](docs/screenshots/transcript.png) | [![Read the summary and choose tasks to follow up on](docs/screenshots/notes.png)](docs/screenshots/notes.png) |
 
 ## Get started
 

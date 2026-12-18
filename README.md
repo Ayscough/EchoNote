@@ -5,6 +5,11 @@
   <p><a href="https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1">下载 Mac 版</a> · <a href="README.en.md">English</a></p>
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/home-dark.png">
+  <img src="docs/screenshots/home.png" width="100%" alt="EchoNote 首页，包含今日待办、文件导入和最近文稿">
+</picture>
+
 ## 用 EchoNote 做什么
 
 - **录制会议**　在主窗口或悬浮胶囊里开始、暂停和结束录音。可以只录麦克风、只录电脑声音，或同时录下双方的声音。
@@ -13,6 +18,14 @@
 - **整理 AI 纪要**　补充会议议程或随手笔记，让 AI 提炼讨论要点、关键决定和待办事项。
 - **跟进待办**　从纪要里选出要跟进的事项，确认后加入个人待办。在首页查看今天的安排和近期截止事项，也可以把单项待办加入 Mac 日历。
 - **导出与分享**　把纪要保存为 Markdown，把文稿导出为 TXT、Markdown、JSON 或 SRT 字幕。
+
+## 从录音到纪要
+
+示例会议「城市漫游 · 播客选题会」
+
+| 按发言人校对，点击时间戳回听 | 查看 AI 纪要，确认要跟进的待办 |
+| :---: | :---: |
+| [![按发言人校对，点击时间戳回听](docs/screenshots/transcript.png)](docs/screenshots/transcript.png) | [![查看 AI 纪要，确认要跟进的待办](docs/screenshots/notes.png)](docs/screenshots/notes.png) |
 
 ## 第一次使用
 
