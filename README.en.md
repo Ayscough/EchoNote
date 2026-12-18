@@ -1,41 +1,68 @@
 <div align="center">
-  <img src="src-tauri/icons/128x128.png" width="72" alt="EchoNote icon" />
+  <img src="src-tauri/icons/128x128.png" width="84" alt="">
   <h1>EchoNote</h1>
-  <p>Record conversations, review transcripts, and turn meeting decisions into tasks.</p>
-  <p><a href="https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1">Download for Mac</a> · <a href="README.md">简体中文</a></p>
+  <p><strong>Record the conversation. Leave with a transcript, notes, and a plan.</strong><br>
+  A recorder for Mac that can transcribe audio and write AI notes entirely on your device.</p>
+  <p><a href="https://github.com/Ayscough/EchoNote/releases/download/v0.2.0-beta.1/EchoNote_0.2.0-beta.1_arm64.dmg"><img src="docs/readme/download-en.svg" width="222" height="48" alt="Download EchoNote for Mac as a DMG"></a><br>
+  Apple Silicon &nbsp;·&nbsp; macOS 26.2+ &nbsp;·&nbsp; <a href="https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1">v0.2.0-beta.1</a></p>
+  <p><a href="README.md">简体中文</a> &nbsp;·&nbsp; <a href="#record-and-import">Tour</a> &nbsp;·&nbsp; <a href="#models-and-privacy">Models &amp; privacy</a> &nbsp;·&nbsp; <a href="#get-started">Get started</a></p>
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/home-dark.png">
-  <img src="docs/screenshots/home.png" width="100%" alt="EchoNote home with today’s tasks, file import, and recent transcripts">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/capsule.png">
+    <img src="docs/screenshots/capsule.gif" width="680" alt="The capsule opens to show a waveform and today’s tasks, pauses, resumes, and folds away">
+  </picture>
+</p>
+<p align="center">
+  <kbd>⌘</kbd> + <kbd>⇧</kbd> + <kbd>Space</kbd> &nbsp; Open the capsule to pause, resume, or check today’s tasks without switching windows.
+</p>
 
-## What you can do
+## Record and import
 
-- **Record meetings.** Start, pause, and finish a recording from the main window or floating controls. Capture your microphone, Mac audio, or both.
-- **Transcribe audio and video.** Drag interviews, lectures, or recordings onto the home screen. Paste a supported media link or import a Bilibili collection.
-- **Listen as you edit.** Search for a phrase and click its timestamp to hear the original audio. Filter by speaker, rename speakers, and correct the transcript.
-- **Create AI meeting notes.** Add an agenda or personal notes to help the AI identify key points, decisions, and action items.
-- **Follow up.** Choose which suggested tasks to add to your list. See today’s plans and upcoming deadlines on the home screen, or add an individual task to Mac Calendar.
-- **Share your work.** Save meeting notes as Markdown and export transcripts as TXT, Markdown, JSON, or SRT subtitles.
+**On a call?** Capture your mic and Mac audio together. Pick just the meeting app to keep other apps out of the recording. No meeting bot or virtual audio driver is required.
 
-## From recording to meeting notes
+**Already have a recording?** Drop an interview, a lecture video, or a voice memo onto the home screen. You can also paste a supported audio or video link, or import a Bilibili collection in one go.
 
-Sample session · Planning a city walk podcast episode
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/home-dark.png"><img src="docs/screenshots/home.png" width="100%" alt="EchoNote home with today’s tasks, file import, and recent transcripts"></picture>
 
-| Review speakers and replay any timestamp | Read the summary and choose tasks to follow up on |
+*The screenshots show the current Chinese interface with sample data from a fictional podcast team.*
+
+## From a conversation to a plan
+
+> **01:12 · Lin Xia** &nbsp; “I’ll map out the route and recording spots today and send them to the group.”
+
+Search for “route” and click the timestamp to hear the original line. Filter by speaker, correct a name, or edit the text as you listen. Add your agenda before generating notes to give the AI context about the decisions that matter.
+
+| Review the transcript | Generate AI notes |
 | :---: | :---: |
-| [![Review speakers and replay any timestamp](docs/screenshots/transcript.png)](docs/screenshots/transcript.png) | [![Read the summary and choose tasks to follow up on](docs/screenshots/notes.png)](docs/screenshots/notes.png) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/transcript-dark.png"><img src="docs/screenshots/transcript.png" width="100%" alt="A podcast planning conversation with speaker names and timestamps"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/notes-dark.png"><img src="docs/screenshots/notes.png" width="100%" alt="A summary of the route, the editorial decision, and three suggested tasks"></picture> |
+
+Choose a template for meetings, interviews, lectures and podcasts, or a quick recap. Save notes as **Markdown** and export transcripts as **TXT, Markdown, JSON, or SRT subtitles**.
+
+## Choose what goes on your calendar
+
+The team picked a breakfast stall, a tram stop, and a bookshop. If you’re planning the route, add **Map the three recording spots** to your list. The other suggestions stay in the meeting notes until you choose them.
+
+See upcoming deadlines on the home screen or plan the month in the calendar. To put a task on your Mac calendar, choose **加入 Mac 日历** and confirm the import. This creates a separate all-day event.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/calendar-dark.png"><img src="docs/screenshots/calendar.png" width="100%" alt="The task calendar showing location scouting, interview scheduling, and editing for the selected day"></picture>
+
+## Models and privacy
+
+Choose transcription and note-taking models separately. For example, keep the audio on your Mac and use an online service only when you want a summary.
+
+| Step | On your Mac | With an online service |
+| --- | --- | --- |
+| Transcription | Download a model or open a compatible local model folder. Audio stays on your Mac. | Your selected provider receives the audio. |
+| AI notes | Use a local model running in Ollama on your Mac. | The provider receives the title, transcript, and any notes you add. The summary request excludes the recording. |
+
+Downloading models and importing links require a connection. Once local models are ready, you can work offline with recordings and files on your Mac. [Data and privacy](docs/release/PRIVACY.en.md)
 
 ## Get started
 
-1. [Download EchoNote](https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1), open the DMG, and drag EchoNote into Applications. The current release requires an Apple Silicon Mac running macOS 26.2 or later.
-2. Download a model, import a compatible model from your Mac, or choose a cloud transcription service. You can switch at any time in the recognition settings.
-3. Start recording from the bottom left, or drag an existing file onto the home screen.
-4. Open the transcript to listen and edit. To generate meeting notes, select an AI service in settings and open the AI notes tab.
+1. [Download EchoNote for Mac](https://github.com/Ayscough/EchoNote/releases/download/v0.2.0-beta.1/EchoNote_0.2.0-beta.1_arm64.dmg), open the DMG, and drag EchoNote into Applications.
+2. Open **识别引擎** (Recognition engines) and download a model, choose a local folder, or connect a cloud service.
+3. Click **开始录音** (Start recording) or drop a file onto the home screen. Open **文稿** (Transcript) to review the text. For a summary, choose a notes model in **识别引擎** and open **AI 纪要** (AI notes).
 
-## Where is my recording processed?
-
-Local transcription runs on your Mac. You can also generate notes with a local AI model. Cloud transcription sends audio to your chosen provider. Online AI notes services receive the title, transcript, and your notes.
-
-[Data and privacy](docs/release/PRIVACY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
+[Installation help and release notes](https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1) · [Report an issue](https://github.com/Ayscough/EchoNote/issues) · [MIT license](LICENSE)

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="48" viewBox="0 0 222 48" role="img" aria-labelledby="label">
+  <title id="label">下载 Mac 版</title>
+  <rect x="0.5" y="0.5" width="221" height="47" rx="14" fill="#1B1C20" stroke="#525358"/>
+  <g fill="none" stroke="#FF945F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 14v13m-5-5 5 5 5-5M17 28v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', Arial, sans-serif">
+    <text x="100" y="29.5" fill="#FFFFFF" font-size="16" font-weight="600">下载 Mac 版</text>
+    <path stroke="#48494D" d="M171 14v20"/>
+    <text x="196" y="28.5" fill="#D5D6DA" font-size="12" font-weight="500">DMG</text>
+  </g>
+</svg>
