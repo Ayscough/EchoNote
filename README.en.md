@@ -17,12 +17,12 @@
 ## Get started
 
 1. [Download EchoNote](https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1), open the DMG, and drag EchoNote into Applications. The current release requires an Apple Silicon Mac running macOS 26.2 or later.
-2. Choose a transcription service or download a local Qwen3-ASR model in the recognition settings.
+2. Download a model, import a compatible model from your Mac, or choose a cloud transcription service. You can switch at any time in the recognition settings.
 3. Start recording from the bottom left, or drag an existing file onto the home screen.
 4. Open the transcript to listen and edit. To generate meeting notes, select an AI service in settings and open the AI notes tab.
 
 ## Where is my recording processed?
 
-Local transcription runs on your Mac. You can also generate notes locally with Ollama. Cloud transcription sends audio to your chosen provider. Online AI notes services receive the title, transcript, and your notes.
+Local transcription runs on your Mac. You can also generate notes with a local AI model. Cloud transcription sends audio to your chosen provider. Online AI notes services receive the title, transcript, and your notes.
 
 [Data and privacy](docs/release/PRIVACY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)

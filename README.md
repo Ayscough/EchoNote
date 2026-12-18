@@ -1,7 +1,7 @@
 <div align="center">
   <img src="src-tauri/icons/128x128.png" width="72" alt="EchoNote 图标" />
   <h1>EchoNote</h1>
-  <p>录下对话，校对文字，把会议里的行动项加入今天的待办。</p>
+  <p>把对话、访谈和课程变成可搜索的文稿，也能从会议中整理纪要和待办。</p>
   <p><a href="https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1">下载 Mac 版</a> · <a href="README.en.md">English</a></p>
 </div>
 
@@ -17,12 +17,12 @@
 ## 第一次使用
 
 1. [下载 EchoNote](https://github.com/Ayscough/EchoNote/releases/tag/v0.2.0-beta.1)，打开 DMG，将 EchoNote 拖入「应用程序」。当前版本适用于搭载 Apple 芯片、运行 macOS 26.2 或更高版本的 Mac。
-2. 打开「识别引擎」，下载或选择本地 Qwen3-ASR 模型，也可以选择云端转写服务。
+2. 在「识别引擎」中下载模型、导入已有的本地模型，或选择云端转写服务。以后可以随时切换。
 3. 点击左下角「开始录音」，或将已有文件拖到首页的「文件导入」区域。
 4. 转写完成后，打开「文稿」回听校对。需要整理会议时，在「识别引擎」中选好 AI 服务，再到「AI 纪要」生成摘要。
 
 ## 我的录音在哪里处理？
 
-选择本地转写时，录音在 Mac 上处理。搭配本机 Ollama 模型，纪要也可以在本地生成。选择云端转写时，音频会发送给所选服务商。使用在线 AI 纪要时，服务商会收到标题、文稿和笔记。
+选择本地转写时，录音在 Mac 上处理。选择本地 AI 模型，纪要也可以在 Mac 上生成。选择云端转写时，音频会发送给所选服务商。使用在线 AI 纪要时，服务商会收到标题、文稿和笔记。
 
 [数据与隐私](docs/release/PRIVACY.md) · [版本更新](CHANGELOG.md) · [MIT 许可证](LICENSE)
